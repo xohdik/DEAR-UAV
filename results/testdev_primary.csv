@@ -1,0 +1,2 @@
+contrast,split,unit,sources,seeds,conditions,bootstrap_draws,completed_jobs,mean_pp,lower95_pp,upper95_pp
+skip_fog_minus_uniform,test-dev,percentage_points,1610,3,3,3000,18,0.009002,0.00080771,0.021371

@@ -1,0 +1,6 @@
+contrast,event,mean,lower95,upper95
+skip_fog_minus_uniform,rec,56.667,31,81.333
+skip_fog_minus_uniform,lost,20.333,3,38.667
+skip_fog_minus_uniform,net,36.333,5,67.667
+skip_fog_minus_uniform,small_net,38.333,14.667,62.008
+skip_fog_minus_uniform,extra_U,-80.333,-141.67,-18.658
